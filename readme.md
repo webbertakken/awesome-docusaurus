@@ -60,6 +60,7 @@
 - [plugin-google-analytics](https://docusaurus.io/docs/api/plugins/@docusaurus/plugin-google-analytics) (official) - The default Google Analytics (GA) plugin.
 - [plugin-google-gtag](https://docusaurus.io/docs/api/plugins/@docusaurus/plugin-google-gtag) (official) - The default Global Site Tag (gtag.js) plugin.
 - [docusaurus-gtm-plugin](https://github.com/LukasGentele/docusaurus-gtm-plugin) - Google Tag Manager (GTM) plugin.
+- [docusaurus-plugin-hitsteps](https://github.com/Hitsteps/docusaurus-plugin-hitsteps) - Privacy-friendly website analytics for Docusaurus with live visitors, heatmaps and session replay; counts client-side page changes.
 - [docusaurus-plugin-matomo](https://github.com/karser/docusaurus-plugin-matomo) - Matomo Analytics plugin.
 - [@ciphera-net/pulse-docusaurus](https://github.com/ciphera-net/pulse-docusaurus) - Pulse Analytics plugin. Privacy-first, no cookies.
 
