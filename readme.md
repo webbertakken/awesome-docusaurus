@@ -62,6 +62,7 @@
 - [docusaurus-gtm-plugin](https://github.com/LukasGentele/docusaurus-gtm-plugin) - Google Tag Manager (GTM) plugin.
 - [docusaurus-plugin-matomo](https://github.com/karser/docusaurus-plugin-matomo) - Matomo Analytics plugin.
 - [@ciphera-net/pulse-docusaurus](https://github.com/ciphera-net/pulse-docusaurus) - Pulse Analytics plugin. Privacy-first, no cookies.
+- [docusaurus-plugin-privatus](https://github.com/Privatus-Analytics/js/tree/main/docusaurus) - Privatus Analytics plugin. Privacy-friendly, cookie-free web analytics.
 
 ### Debugging
 
